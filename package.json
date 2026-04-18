@@ -1,0 +1,23 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "A functional, multi-page web application prototype built with vanilla HTML, CSS, and JavaScript that demonstrates the EmailForce AI-powered email marketing platform concept.",
+  "main": "ai-integration.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hariscorpio/EmailForce.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hariscorpio/EmailForce/issues"
+  },
+  "homepage": "https://github.com/hariscorpio/EmailForce#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
